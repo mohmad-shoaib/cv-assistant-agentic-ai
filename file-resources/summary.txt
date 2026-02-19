@@ -1,0 +1,136 @@
+My name is Shoaib Mohammad. I'm an architect, software engineer and data scientist. I'm originally from Kashmir, India, but I moved to Bangalore in 2016.
+I love all foods, particularly French food, but strangely I'm repelled by almost all forms of cheese. I'm not allergic, I just hate the taste! I make an exception for cream cheese and mozarella though - cheesecake and pizza are the greatest.
+My notice period in current company is 3 months, which can be negotiated. 
+I'm intrested in architectural roles.
+
+SUMMARY
+An Associate Architect having 12+ years of experience in designing & developing cutting edge software solutions for different companies/clients. I have developed real-time mobile & web applications, back-end management systems including content management, e-commerce, chats, customer relations and communication interfaces.
+  
+CORE COMPETENCIES
+Agentic AI, Python, Flask, Django, React JS, Angular JS, Dart, Flutter, Azure, GKE, Docker, PHP, LAMP, Laravel, CodeIgniter, MySQL, Keycloak, HTML, CSS, Bootstrap, JavaScript, jQuery, MongoDB, Elastic Search, Apache, Unix. 
+
+ACHIEVEMENTS
+•	I have been given Spot award in year 2024 by Tarento Technologies, for showing outstanding performance in My Bharat project.
+•	I have been given Team Impact award in year 2021 by Tarento Technologies, for showing best performance and impacting overall team performance in UIDAI (Unique Identification Authority of India).
+•	I was awarded Star of the year in year 2021 by Tarento Technologies, for showing best performance.
+•	I was awarded as Steller performer of the year in year 2019, 2020, 2021, 2022 by Tarento Technologies, for showing best performance.
+•	My team was awarded as Best Team of the year in year 2020, 2021 & 2022 by Tarento Technologies, for showing best performance.
+•	I was awarded as Best Mentor of the year in year 2020, 2021 & 2022 by Tarento Technologies, for mentoring the new joinees and existing team members.
+•	I was awarded as Ambassador of the year in year 2018 by Tarento Technologies for representing it & working at onshore (Sweden).
+•	I was awarded as Valued contributor of the year in year 2017 by Tarento Technologies for showing good teamwork & contribution in the projects.
+
+Responsibilities 
+
+Designed the overall system architecture and technology stack. 
+Led the development team and provided technical guidance. 
+Defined coding standards, best practices, and code quality processes. 
+Review system design, APIs, and security implementations. 
+Ensured scalable, secure, and high-performance solutions. 
+Coordinated with stakeholders for technical decisions and delivery. 
+
+WORK EXPERIENCE
+
+TARENTO TECHNOLOGIES                              
+https://www.tarento.com
+Product Owner / Associate Architect
+From October 2016 – Present
+Worked offshore (Bengaluru) and onshore (Sweden)
+Bengaluru Area, India
+JOB ROLE
+•	Understood client requirements & functional specifications.
+•	Work in a full Lean/Agile collaborative environment - including interactive discussions, iterative development, estimations, and design sessions.
+•	Created the project architecture.
+•	Performed database development, as well as application development.
+•	Worked closely with the UI/UX designers to make the product more user friendly.
+•	Took sessions to discuss new methodologies & technologies.
+•	Lead the mobile/web team in overall development.
+
+PROJECTS DONE
+Ashok Leyland (https://engage.ashokleyland.com)						(Current project)
+HR teams, managers, and employees use the platform to stay connected, aligned, and engaged in daily work activities. 
+Tools and Technologies:	Python & Flutter. 
+
+My Bharat (https://mybharat.gov.in) – It’s is an autonomous body that has been set up by the Government of India. It’s is an online Youth Leadership and Social Engagement Platform that aims to empower and engage youth to become leaders and active citizens. The platform connects youth with programs and learning opportunities in Businesses, Government Departments and Non-Profit Organisations.
+Tools and Technologies: React, Keycloak & Lumen.
+
+iGOT - Karmayogi (https://igot-dev.in/) – It’s a mobile first platform that will enable and incentivize millions of civil servants to become better at their jobs, support their colleagues across government and achieve an ambitious vision for their careers.
+Tools and Technologies: Dart & Flutter.
+
+TASKS – It’s a mobile application which lets users create tasks with different priorities. A task has a complete lifecycle. A task can be created with due date. One time & periodic notifications is implemented in the application, which reminds users about the task due date. Tasks is powered by Google synchronization.  
+Tools and Technologies: Dart & Flutter.
+
+FEROVALO (https://tool.ferovalo.com/) – Web application for consulting service providers to companies. And generating contracts between Ferovalo and their customers. It has a feature to create employees/consultants who can create their CVs and apply to assignments created by the Ferovalo.
+Tools and Technologies: JavaScript, Bootstrap 3, PHP 7.0, Redis, Laravel 5.4.
+ARKENZOO (https://www.arkenzoo.se) – It’s an e-commerce application for pet food, where users can order pet food. They have the option to pick up at the nearest store and get it home delivered. Also developed APIs for both android & iOS apps.
+Tools and Technologies: PHP. MySQL, Memcached, Twig, JWT.
+
+AURORA DESK (https://aurora-desk.idc.tarento.com) – Task management system for originations. Multiple organizations can be created with respective admins & users. Assigning tasks can be made easy using this application. A task can have many status (Assigned, in progress etc.) & can be tracked as well. This application has been made in React JS to make it fast and progressive web application.
+Tools and Technologies: JavaScript, bootstrap 4, React JS & Django.
+
+RAINWEB (http://rain.idc.tarento.com) – It’s Data visualization framework. Dashboard configuration & analytics data is coming from the backend which defines the dashboard & visualizations in the framework. For organization customers feedback can be visualized using this application e.g., how many users have given negative ratings, how many are satisfied, how much sales have been done in last 7 days etc.
+Tools and Technologies: Typescript, Angular 7, Chart JS & D3 Charts.
+
+CLOUDREEL (https://bergmandev.cloudreel.se) – It’s a web application for composing, editing & generating movie using Image, Text, Audio & Video clips. Client was having offline application & wanted to make online, so I proposed the solution and eventually application was developed & deployed. Ans old data was migrated successfully.
+Tools and Technologies: Python 3.6.3, Celery, RabbitMQ, Mongo dB, Flask 0.12.2.
+
+
+INSIGHTS MARKETING &COMMUNICATION 
+https://www.insightsdubai.com
+Software Engineer (Team Leader)
+From August 2014 – August 2016
+Srinagar Area, India
+JOB ROLE
+•	Understanding client requirements & functional specifications.
+•	Developed SRS (Software Requirements Specification) document.
+•	Managed, maintained, developed & deployed applications & databases in response to business needs.
+•	Perform database administration & development, as well as application development.
+•	Worked with the client to add functionality to existing databases in production.
+
+
+
+
+PROJECTS DONE
+IBMS (http://ibmsv2.insightssoftwares.com) - It’s Business Management System developed. It’s managing the employees with HR & Sales modules and client’s payments, clients, and their projects as well. An email client was also developed & integrated with the application.
+Tools and Technologies: PHP, CodeIgniter, MySQL, JavaScript, Ajax, jQuery, HTML
+
+INGARAGES (http://demo.ingarages.com) - A SAAS model-based application for Garages for managing Jobs (Direct, Insurance & LPO), Clients, Inventory, Payments & Accounting. 
+Tools and Technologies: PHP, CodeIgniter, MySQL, JavaScript, Ajax, jQuery, HTML
+
+HRMS (http://hrms.insightssoftwares.com) - A generalized Human Resource Management System, that manages employees of an organization. 
+Tools and Technologies: PHP, CodeIgniter, MySQL, JavaScript, Ajax, jQuery, HTML
+
+
+CUBOID MEDIA PVT LTD 
+http://www.cuboidmedia.in
+Software Engineer
+From November 2013 – July 2014
+Srinagar Area, India
+
+JOB ROLE
+•	Understood client requirements & functional specifications.
+•	Managed, maintained, developed & deployed applications & databases in response to business needs.
+•	Put in measures to deal with user access & security.
+•	Performed maintenance & updates to existed applications as requested.   	
+
+
+SOFTWARE SKILLS
+LANGUAGES - Dart, PHP, Python, Node JS, TypeScript, JavaScript, C/C++, HTML
+DBMS - MySQL, Mongo DB
+FRAMEWORKS – Angular JS, CodeIgniter, Express, Flask, Flutter, Laravel, Open AI, Crew AI & React JS.
+WEBSERVICES - REST, SOAP
+CMS - WordPress, OpenCart, Headless CMS
+OTHERSKILLS - Linux, Mac, Lamp, Git, Gulp, Sphinx, Redis, Rabbit MQ, Celery, Docker
+
+
+EDUCATIONAL QUALIFICATION
+MASTER'S IN COMPUTER APPLICATIONS (‘B’-Level) from CASET College of Computer Science & Engineering through NIELIT in July 2012.
+Project/Theseus: Shopping portal for web users where they can buy & pay for the goods. 
+BACHELOR'S IN SCIENCE (B.Sc.) from Shri Pratap College through Kashmir University in February 2007.
+
+BLOGS
+Setting Up Your First Cluster on Google Kubernetes Engine (GKE)
+https://medium.com/@shoaibmohmad/setting-up-your-first-cluster-on-google-kubernetes-engine-gke-7c1d60719861
+
+A Guide to Docker
+https://medium.com/@shoaibmohmad/a-guide-to-docker-3ec67e43c808
+
